@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Confession</title>
+</head>
+<body style="text-align:center; font-family:Arial; margin-top:50px;">
+    <h1>Hey... I have something to tell you ❤️</h1>
+    <p>Do you feel the same way?</p>
+    <button onclick="showResponse('yes')">Yes</button>
+    <button onclick="showResponse('no')">No</button>
+    <h2 id="response"></h2>
+
+    <script>
+        function showResponse(answer) {
+            const resp = document.getElementById("response");
+            if(answer === "yes"){
+                resp.textContent = "Wow! I'm so happy! 😊";
+            } else if(answer === "no") {
+                resp.textContent = "That's okay, I respect your feelings. 😌";
+            }
+        }
+    </script>
+</body>
+</html>
